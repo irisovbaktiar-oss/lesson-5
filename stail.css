@@ -1,0 +1,13 @@
+.bmv h1 {
+  color: white;
+}
+
+.bmv input {
+  width: 10px;
+  height: 20px;
+}
+
+.bmv a {
+  text-decoration: none;
+  text-align: center;
+}
